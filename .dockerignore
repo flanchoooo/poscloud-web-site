@@ -1,0 +1,12 @@
+.git
+.idea
+Dockerfile
+docker-compose.yml
+README.md
+Readme.txt
+node_modules
+npm-debug.log
+*.swp
+*.swo
+**/.DS_Store
+

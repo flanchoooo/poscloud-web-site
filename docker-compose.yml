@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    # For local development, uncomment the next two lines to live-reload files
+    # volumes:
+    #   - ./:/usr/share/nginx/html:ro
+

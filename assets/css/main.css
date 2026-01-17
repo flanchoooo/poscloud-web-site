@@ -1052,15 +1052,39 @@ section,
 }
 
 .clients .swiper {
-  padding: 10px 0;
+  padding: 20px 0;
 }
 
 .clients .swiper-wrapper {
   height: auto;
 }
 
+.clients .swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+}
+
 .clients .swiper-slide img {
+  display: block;
+  max-height: 120px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
   transition: 0.3s;
+}
+
+@media (min-width: 768px) {
+  .clients .swiper-slide img {
+    max-height: 140px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .clients .swiper-slide img {
+    max-height: 160px;
+  }
 }
 
 .clients .swiper-slide img:hover {
